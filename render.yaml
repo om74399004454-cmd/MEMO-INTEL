@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: memo-intel
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: false

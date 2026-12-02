@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b12">
+<meta name="description" content="MEMO INTEL — public-source research and defensive security toolkit">
+<title>MEMO INTEL — Intelligence Workspace</title><link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-vibe="midnight">
+<div class="app-shell">
+<aside class="sidebar">
+ <a class="brand" href="#home"><span class="brand-mark">M</span><span><b>MEMO INTEL</b><small>INTELLIGENCE WORKSPACE</small></span></a>
+ <div class="side-caption" data-i18n="workspace">WORKSPACE</div>
+ <a class="nav active" href="#home" data-i18n="dashboard">◫ Dashboard</a><a class="nav" href="#directory" data-i18n="allTools">▦ All tools</a>
+ <div class="side-caption" data-i18n="collections">COLLECTIONS</div>
+ <a class="nav" href="#directory" data-filter="OSINT">◈ OSINT</a><a class="nav" href="#directory" data-filter="SCANNING">⌕ SCANNING</a><a class="nav" href="#directory" data-filter="SECURITY">⬡ SECURITY</a><a class="nav" href="#directory" data-filter="FORENSICS">▤ FORENSICS</a><a class="nav" href="#directory" data-filter="NETWORK">⌁ NETWORK</a><a class="nav" href="#directory" data-filter="UTILITIES">⚙ UTILITIES</a>
+ <div class="sidebar-foot"><span class="live-dot"></span><span data-i18n="publicData">PUBLIC DATA • DEFENSIVE USE</span><small>MEMO INTEL / 4.0</small></div>
+</aside>
+<main id="home" class="main">
+ <header class="topbar"><div class="crumb">MEMO INTEL <span>/</span> <b data-i18n="overview">OVERVIEW</b></div><div class="top-controls"><label class="select-wrap"><span data-i18n="language">Language</span><select id="language"><option value="en">English</option><option value="ar">العربية</option><option value="ru">Русский</option><option value="zh">中文</option><option value="ja">日本語</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option></select></label><label class="select-wrap"><span data-i18n="appearance">Appearance</span><select id="vibe"><option value="midnight">Midnight</option><option value="cyber">Cyber</option><option value="light">Light</option></select></label></div></header>
+ <section class="hero"><div class="hero-copy"><div class="eyebrow"><i></i><span data-i18n="eyebrow">OPEN-SOURCE INTELLIGENCE PLATFORM</span></div><h1 data-i18n="heroTitle">Research clearly.<br><em>See the whole picture.</em></h1><p data-i18n="heroText">A practical workspace for public information, privacy-aware lookups, file analysis and defensive security checks.</p><a class="hero-btn" href="#directory" data-i18n="explore">Explore tools <span>↘</span></a></div><div class="hero-art"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-core">M<span>INTEL</span></div><div class="art-label label-a">PUBLIC SOURCES</div><div class="art-label label-b">ANALYSIS CORE</div></div><div class="hero-bottom"><span>MEMO INTEL <b>04.0</b></span><span data-i18n="privacyFirst">PRIVACY-AWARE BY DESIGN</span></div></section>
+ <section class="stats-row"><div class="stat"><small data-i18n="toolLibrary">TOOL LIBRARY</small><b id="toolCount">36</b><span data-i18n="catalogTools">tools in catalogue</span></div><div class="stat"><small data-i18n="languages">LANGUAGES</small><b>08</b><span data-i18n="interfaceLocales">interface locales</span></div><div class="stat"><small data-i18n="processing">PROCESSING</small><b data-i18n="localFirst">LOCAL-FIRST</b><span data-i18n="filePrivacy">file analysis stays in browser</span></div></section>
+ <section id="directory" class="directory"><div class="section-top"><div><div class="eyebrow" data-i18n="directoryEyebrow">DISCOVER & ANALYZE</div><h2 data-i18n="directoryTitle">Tool directory</h2><p data-i18n="directoryText">Choose a tool. Results appear as readable cards, not terminal output.</p></div><div class="searchbox"><span>⌕</span><input id="search" type="search" data-placeholder="searchPlaceholder" placeholder="Search tools or categories..."></div></div><div class="filter-row" id="filters"></div><div id="toolGrid"></div><div id="emptyState" class="empty-state" hidden><div class="empty-icon">⌕</div><h3 data-i18n="noTools">No tools found</h3><p data-i18n="trySearch">Try another search term.</p></div></section>
+ <footer><b>MEMO INTEL</b><span data-i18n="footerText">Independent public-source research • Defensive analysis • Respect privacy</span><span>© 2026</span></footer>
+</main></div>
+<div class="modal" id="modal" hidden><div class="modal-backdrop" data-close></div><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header class="dialog-head"><div><div class="eyebrow" id="modalCategory">TOOL</div><h2 id="modalTitle">Tool name</h2><p id="modalDesc"></p></div><button class="icon-btn" id="close" aria-label="Close">×</button></header><div id="toolForm" class="tool-form"></div><div class="result-area" id="resultArea" hidden></div><div class="dialog-actions"><button id="run" class="run-btn"><span>↗</span><span data-i18n="runTool">Run tool</span></button><button id="export" class="export-btn" hidden data-i18n="exportJson">Export JSON ↓</button></div><div class="dialog-note" data-i18n="safetyNote">Use this platform for public information and systems you own or are authorized to assess. Location estimates are approximate.</div></section></div>
+<script src="https://cdn.jsdelivr.net/npm/exifreader@4.57.0/dist/exif-reader.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1.11.20/bundle/libphonenumber-js.min.js"></script>
+<script src="js/app.js"></script>
+</body></html>
